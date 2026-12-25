@@ -1,20 +1,20 @@
 {
   "ok": true,
   "mode": "close-scan",
-  "runAt": "2026-12-24 23:52:16",
-  "tradeDate": "2026-12-24",
+  "runAt": "2026-12-25 23:56:13",
+  "tradeDate": "2026-12-25",
   "provider": "tickflow",
   "strategyName": "强中强反转突破策略 第二版",
   "strategyDescription": "收盘后扫描大盘恐慌放量下跌时逆势收阳的强势个股，用于生成次日观察清单。",
   "warnings": [],
   "market": {
-    "date": "2026-12-24",
-    "time": "15:52",
+    "date": "2026-12-25",
+    "time": "15:56",
     "indexAboveMa": false,
     "limitDownCount": 0,
     "crashDays": 0,
-    "marketDrop": 0.14,
-    "marketVolRatio": 0.8,
+    "marketDrop": 0.73,
+    "marketVolRatio": 0.82,
     "ma20Up": true,
     "stockCount": 80
   },
@@ -53,17 +53,17 @@
     "s1": [
       {
         "name": "大盘跌幅",
-        "val": "0.14% >= 1.0%",
+        "val": "0.73% >= 1.0%",
         "status": "阻断"
       },
       {
         "name": "个股收盘价",
-        "val": "收盘 < 昨收",
-        "status": "阻断"
+        "val": "收盘 >= 昨收",
+        "status": "通过"
       },
       {
         "name": "大盘恐慌放量",
-        "val": "0.8 >= 1.5",
+        "val": "0.82 >= 1.5",
         "status": "阻断"
       },
       {
@@ -80,7 +80,7 @@
       },
       {
         "name": "资金未流出",
-        "val": "3 >= 5",
+        "val": "4 >= 5",
         "status": "阻断"
       },
       {
@@ -90,8 +90,8 @@
       },
       {
         "name": "特大单净流入",
-        "val": "0 >= 1",
-        "status": "阻断"
+        "val": "1 >= 1",
+        "status": "通过"
       }
     ]
   },
