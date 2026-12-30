@@ -1,11 +1,11 @@
 {
   "ok": true,
   "mode": "close-scan",
-  "runAt": "2026-12-30 00:43:39",
-  "tradeDate": "2026-12-29",
+  "runAt": "2026-12-31 00:26:42",
+  "tradeDate": "2026-12-30",
   "provider": "tickflow",
   "warnings": [],
   "latestFile": "public-data/latest-scan.json",
   "marketFile": "public-data/market-snapshot.json",
-  "historyFile": "public-data/history/2026-12-29.json"
+  "historyFile": "public-data/history/2026-12-30.json"
 }
