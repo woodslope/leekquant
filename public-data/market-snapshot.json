@@ -1,7 +1,7 @@
 {
   "ok": true,
   "mode": "close-scan",
-  "runAt": "2027-01-01 00:40:32",
+  "runAt": "2027-01-02 00:53:00",
   "tradeDate": "2026-12-31",
   "provider": "tickflow",
   "warnings": [],
@@ -13,7 +13,7 @@
     "marketDrop": 0.76,
     "marketVolRatio": 1.03,
     "ma20Up": true,
-    "time": "16:40",
+    "time": "16:53",
     "stocks": [
       {
         "id": "600000",
